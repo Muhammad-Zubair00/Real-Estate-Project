@@ -1,0 +1,7 @@
+@font-face {
+    font-family: Work_Sans;
+    src: url(../src/assets/WorkSans-VariableFont_wght.ttf);
+}
+body{
+    font-family: Work_Sans;
+}
